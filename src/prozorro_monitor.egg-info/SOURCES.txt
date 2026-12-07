@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/prozorro_monitor/__init__.py
+src/prozorro_monitor/cli.py
+src/prozorro_monitor.egg-info/PKG-INFO
+src/prozorro_monitor.egg-info/SOURCES.txt
+src/prozorro_monitor.egg-info/dependency_links.txt
+src/prozorro_monitor.egg-info/entry_points.txt
+src/prozorro_monitor.egg-info/requires.txt
+src/prozorro_monitor.egg-info/top_level.txt

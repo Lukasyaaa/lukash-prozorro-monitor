@@ -1,0 +1,2 @@
+[console_scripts]
+prozorro-monitor = prozorro_monitor.cli:main
