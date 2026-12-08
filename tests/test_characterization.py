@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 from prozorro_monitor.pipeline import load_vacancies

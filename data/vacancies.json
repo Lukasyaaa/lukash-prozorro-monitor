@@ -1,0 +1,14 @@
+[
+  {"title": " Python Developer ", "company": "Acme", "salary": "1500", "city": "Київ"},
+  {"title": "python developer", "company": "Acme", "salary": "1500", "city": "Київ"},
+  {"title": "", "company": "Beta", "salary": "900", "city": "Львів"},
+  {"title": "Data Analyst", "company": "Beta", "salary": "за домовленістю", "city": "Львів"},
+  {"title": " data analyst ", "company": "Beta", "salary": "не вказано", "city": "Львів"},
+  {"title": "Frontend Developer", "company": "Nova", "salary": "1800", "city": "Одеса"},
+  {"title": "frontend developer", "company": "Nova", "salary": "1800", "city": "Одеса"},
+  {"title": "Backend Developer", "company": "Tech", "salary": "2000", "city": "Харків"},
+  {"title": "QA Engineer", "company": "Soft", "salary": "1200", "city": "Київ"},
+  {"title": "DevOps Engineer", "company": "Cloud", "salary": "2500", "city": "Львів"},
+  {"title": "Data Engineer", "company": "Data", "salary": "N/A", "city": "Харків"},
+  {"title": "Product Manager", "company": "Gamma", "salary": "", "city": "Київ"}
+]
