@@ -1,12 +1,28 @@
-from prozorro_monitor.domain.text import normalize_title
+import argparse
+from pathlib import Path
+
+from .pipeline import count_by_city, load_vacancies
 
 
 def main() -> None:
-    title = "  Prozorro   Monitor  "
-    normalized_title = normalize_title(title)
+    parser = argparse.ArgumentParser(description="Prozorro Monitor")
+    parser.add_argument(
+        "path",
+        nargs="?",
+        type=Path,
+        default=Path("data/vacancies.json"),
+        help="Шлях до JSON-файлу з вакансіями",
+    )
+    args = parser.parse_args()
 
-    print("Prozorro Monitor 0.1.0 — середовище налаштовано")
-    print(f"Нормалізована назва: {normalized_title}")
+    vacancies = load_vacancies(args.path)
+    city_counts = count_by_city(vacancies)
+
+    print(f"Завантажено вакансій: {len(vacancies)}")
+    print("Кількість вакансій за містами:")
+
+    for city, count in city_counts.items():
+        print(f"{city}: {count}")
 
 
 if __name__ == "__main__":
